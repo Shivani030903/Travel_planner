@@ -1,0 +1,138 @@
+*{
+    padding:0;
+    margin: 0;
+    font-family: sans-serif;
+    
+}
+body
+{
+    background: url(bg8.jpg)no-repeat;
+    background-size: cover;
+    color:#fff;
+    z-index: 10000;
+    min-height: 10vh; 
+}
+.reg-form
+{
+    display: flex;
+    flex-direction: column;
+    height: 650px;
+    border: 1px solid rgb(116, 113, 113);
+    background-color: rgba(0, 0, 0, 0.5);
+    box-shadow: inset -5px -5px rgba(0, 0, 0, 0.5);
+    border-radius: 25px;
+    
+    align-items: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 400px;
+}
+.reg-form h2
+{
+    font-size: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    margin: 25px 0;
+    color: #bfdae3;
+
+}
+.reg-form p
+{
+    font-size: 20px;
+    margin: 15px 0;
+    color: rgb(232, 240, 240);
+}
+.reg-form input
+{
+    font-size: 16px;
+    padding: 15px 10px;
+    width: 100%;
+    border: 1px solid #787575;
+    border-radius: 100px;
+    outline: none;
+    background-color: rgb(203, 198, 198) ;
+}
+.reg-form button
+{
+    font-size: 18px ;
+    font-weight: bold;
+    margin: 20px 0;
+    padding: 10px 15px;
+    width: 60%;
+    border: 0;
+    border-radius: 80px;
+    background-color: #427388;
+    color: #f1eded;
+    cursor: pointer;
+    
+}
+.reg-form button:hover
+{
+    color: rgb(3, 96, 124);
+    background:rgb(121, 191, 211);
+}
+input:focus
+{
+    border: 1px solid rgb(184, 179, 179);
+}
+.terms
+{
+    margin-top: 0 rem;
+}
+.terms input
+{
+    height: 0em;
+    width:0em;
+    vertical-align: middle;
+    cursor: pointer;
+}
+.terms label
+{
+    font-size: 0.9rem;
+}
+.terms a
+{
+    color: #3c9af3;
+    text-decoration: none;
+}
+.member
+{
+    font-size: 0.8 rem;
+    margin-top: 0rem;
+    color:#f3eeee;
+}
+.member a
+{
+    color:#0682f5;
+    text-decoration: none;
+}
+
+.recover
+{
+    text-align: right;
+    font-size: 0.7rem;
+    margin: 0.3rem 1.4rem 0 0;
+}
+.recover a
+{
+    text-decoration: none;
+    color:#ededf0;
+    height: 200px;
+    width: 30px;
+
+}
+.log-form button
+{
+    font-size: 18px ;
+    font-weight: bold;
+    margin: 20px 0;
+    padding: 10px 15px;
+    width: 100%;
+    border: 0;
+    border-radius: 80px;
+    background-color: #427388;
+    color: #f1eded;
+    cursor: pointer;
+}

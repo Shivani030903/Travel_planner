@@ -1,0 +1,34 @@
+*{
+    box-sizing: border-box;
+}
+
+
+.gallery
+{
+    float: left;
+    width: 33.33%;
+    padding: 0px;
+}
+.row::after
+{
+    content: "";
+    clear:both;
+    display: table;
+    
+
+}
+
+.gallery:hover
+{
+    border: 1px solid rgb(62, 61, 61) ;
+}
+.gallery img
+{
+    
+    height: auto;
+}
+p
+{
+    text-align: center;
+    font-size: large;
+}

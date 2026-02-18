@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+
+*{ 
+  font-family: 'Nunito', sans-serif;
+  margin:0; padding:0;
+  box-sizing: border-box;
+  text-transform: capitalize;
+  outline: none; border:none;
+  text-decoration: none;
+  transition: all 0.5s linear;
+}  
+
+
+
+.container img
+{
+  float:right;
+  width: 40%;
+  
+}
+.container img
+{
+  float:right;
+  width:40%;
+}
+body
+{
+  background: url(disc-bg.jpg)no-repeat;
+  height:0%;
+}
+.bg-image
+{
+  background: url(disc-bg.jpg)no-repeat;
+  filter: blur(8px);
+  -webkit-filter: blur(10px);
+}
+.container pre
+{
+  font-size: 110%;
+  
+  color: #060505 solid;
+  padding: 1rem 0;
+}
+.container h2
+{
+  font-size:100%;
+  color: #333;
+}

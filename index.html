@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <!--font awsome cdn link-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <title>Travelize</title>
+</head>
+<body >
+<!--header section start-->
+<header>
+    <div id="menu-bar" class="fas fa-bars"></div>
+    <a href="#" class="logo"><span>T</span>ravelize</a>;
+
+    <nav class="navbar">
+        <a href="#home">home</a>
+        <a href="#book">book</a>
+        <a href="#packages">packages</a>
+        <a href="#services">services</a>
+        <a href="#gallery">gallery</a>
+        <a href="#review">review</a>
+        <a href="#contact">contact</a>
+    </nav>
+    <div class="icons">
+        <i class="fas fa-search" id="search-btn"></i>
+        <i class="fas fa-user" id="login-btn"></i>
+    </div>
+    <form action="" class="search-bar-container">
+        <input type="search" id="search-bar" placeholder="search here...">      
+        <label for="search-bar" class="fas fa-search"></label>       
+    </form>
+    
+</header>
+
+
+<!--header section end-->
+
+<!--login form start -->
+<div class="login-form-container">
+
+    <i class="fas fa-times" id="form-close"></i>
+    <form action="">  
+    <h3 class="loginpage">login</h3>  
+    <input type="email" class="box" placeholder="Enter your email">   
+    <input type="password" class="box" placeholder="Enter your password">   
+    <input type="submit" value="login now" class="btn">
+    <input type="checkbox" id="remember">
+    <label for="remember">remember me</label>   
+    <p>forget password? <a href="#">click here</a></p>   
+    <p>don't have and account? <a href="pro.html">register now</a></p>   
+    </form>
+    
+</div>
+<!--login form end-->
+    <!--home section start-->
+<section class="home" id="home" >
+    <div class="content">
+        <h3>Wander Wisely</h3>
+        <p>discover new places with us, adventure awaits</p>
+        <a href ="discover.html" class="btn">discover more</a>
+    </div>
+
+    <div class="controls">
+        
+        <span class="image active" data-src="beach.jpg"></span>
+        <span class="image" data-src="beach2.jpg"></span>
+        <span class="image" data-src="beach3.jpg"></span>
+        <span class="image" data-src="beach4.jpg"></span>
+        <span class="image" data-src="beach5.jpg"></span>
+    </div>
+    <div class="homeimg">
+        <img src="beach.jpg" id="photo" >
+    </div>
+</section>
+    <!--home section end-->
+    <!--book section starts-->
+    <section class="book" id="book" >
+        <h1 class="heading">
+            <span>b</span>
+            <span>o</span>
+            <span>o</span>
+            <span>k</span>
+            <span class="space"></span>
+            <span>n</span>
+            <span>o</span>
+            <span>w</span>
+        </h1>
+
+        <div class="row">
+            <div class="im">
+                <img src="book.jpg" alt="">
+            </div>
+            <form id="bookingForm">
+                 <div class="inputBox">
+                    <h3>Where to</h3>
+                    <input type="text" id="place name" placeholder="place name" required>
+                 </div>
+                 <div class="inputBox">
+                    <h3>how many</h3>
+                    <input type="number" id="guests" placeholder="number of guests">
+                 </div>
+                 <div class="inputBox">
+                    <h3>arrivals</h3>
+                    <input type="date" id="arrivalDate">
+                 </div>
+                 <div class="inputBox">
+                    <h3>leaving</h3>
+                    <input type="date" id="leavingDate">
+                 </div>
+                 
+                 <input type="submit" class="btn" button-onclick="book()" style="background-color: rgb(38, 102, 139)">
+                 
+            </form>
+            <script>
+                function book()
+                {
+                    document.getElementById('bookingForm').addEventListener('submit', function(event) 
+                    {
+                        event.preventDefault();
+                        // Get form values
+                        var placeName = document.getElementById('placeName').value;
+                        var guests = document.getElementById('guests').value;
+                        var arrivalDate = document.getElementById('arrivalDate').value;
+                        var leavingDate = document.getElementById('leavingDate').value;
+                        // Display booking details
+                    alert('Booking Details:\n\nWhere To: ' + placeName + '\nNumber of Guests: ' + guests + '\nArrival Date: ' + arrivalDate + '\nLeaving Date: ' + leavingDate);
+                    });
+
+                }
+             </script>
+        </div>
+    </section>
+    <!--book section ends-->
+    <!--packages section start-->
+    <section class="packages" id="packages">
+        <h1 class="heading">
+            <span>p</span>
+            <span>a</span>
+            <span>c</span>
+            <span>k</span>
+            <span>a</span>
+            <span>g</span>
+            <span>e</span>
+            <span>s</span>
+        </h1>
+        <div class="box-container">
+            <div class="box">
+                <img src="tajmahal.jpg" alt="">
+                <div class="content">
+                    <h3><i class="fas fa-map-market-alt"></i>Taj Mahal</h3>   
+                    <p>Majestically located on the banks of Yamuna River, this wonder of the world was built by the Mughal Emperor Shah Jahan as a memorial for his beloved wife Mumtaz Mahal.</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>       
+                    </div>
+                    <div class="price">&#8377;17k<span>&#8377;27k</span></div>
+                    <a href="tajmahal.html" class="btn">book now</a>
+
+                </div>
+            </div>
+            <div class="box">
+                <img src="goa.avif" alt="">
+                <div class="content">
+                    <h3><i class="fas fa-map-market-alt"></i>Goa</h3>   
+                    <p>One of the most popular beaches in Goa, Baga Beach offers quirky beach-side shacks and a number of thrilling water sports.</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>       
+                    </div>
+                    <div class="price">&#8377;10k<span>&#8377;17k</span></div>
+                    <a href="#book" class="btn">book now</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="rishikesh.avif" alt="">
+                <div class="content">
+                    <h3><i class="fas fa-map-market-alt"></i>Rishikesh</h3>   
+                    <p>Rishikesh is a spiritual hub renowned for yoga and meditation along the sacred Ganges River. Dotted with numerous ashrams and temples, offering spiritual solace, adventure sports like white-water rafting and bungee jumping.</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>       
+                    </div>
+                    <div class="price">&#8377;15k<span>&#8377;21k</span></div>
+                    <a href="#book" class="btn">book now</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="manali.avif" alt="">
+                <div class="content">
+                    <h3><i class="fas fa-map-market-alt"></i>Manali</h3>   
+                    <p> Manali offers breathtaking landscapes, adventure activities like trekking and skiing, and the famous Hidimba Devi Temple, making it a popular tourist destination in Himachal Pradesh.</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>       
+                    </div>
+                    <div class="price">&#8377;30k<span>&#8377;37k</span></div>
+                    <a href="#book" class="btn">book now</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="darjeling.jpg" alt="">
+                <div class="content">
+                    <h3><i class="fas fa-map-market-alt"></i>Darjeeling</h3>   
+                    <p>
+                        Darjeeling, situated in the Indian state of West Bengal, is renowned for its stunning tea estates, panoramic views of the Himalayas, and vibrant culture. It's a charming hill station that offers tourists a mix of natural beauty, rich history, and delicious tea experiences.</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>       
+                    </div>
+                    <div class="price">&#8377;35k<span>&#8377;40k</span></div>
+                    <a href="#book" class="btn">book now</a>
+
+                </div>
+            </div>
+            <div class="box">
+                <img src="srinagar.jpg" alt="">
+                <div class="content">
+                    <h3><i class="fas fa-map-market-alt"></i>Srinagar</h3>   
+                    <p>
+                        Srinagar, the summer capital of Jammu and Kashmir in India, is famed for its serene Dal Lake, picturesque houseboats, and Mughal gardens such as Shalimar Bagh and Nishat Bagh. It's a cultural melting pot, known for its handicrafts, traditional Kashmiri cuisine, and warm hospitality amidst the breathtaking backdrop of the Himalayas.</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>       
+                    </div>
+                    <div class="price">$90.00<span>$120.00</span></div>
+                    <a href="#book" class="btn">book now</a>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--packages section ends-->
+<!--services section starts-->
+<section class="services" id="services">
+
+    <h1 class="heading">
+        <span>s</span>
+        <span>e</span>
+        <span>r</span>
+        <span>v</span>
+        <span>i</span>
+        <span>c</span>
+        <span>e</span>
+        <span>s</span>
+    </h1>
+    <div class="box-container">
+        <div class="box">
+            <i class="fas fa-hotel"></i>
+            <h3>affordable hotels</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore commodi earum, quis voluptate exercitationem ut minima itaque iusto ipsum corrupti!</p>
+        </div>
+        <div class="box">
+            <i class="fas fa-utensils"></i>
+            <h3>food and drinks</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore commodi earum, quis voluptate exercitationem ut minima itaque iusto ipsum corrupti!</p>
+        </div>
+        <div class="box">
+            <i class="fas fa-bullhorn"></i>
+            <h3>safety guide</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore commodi earum, quis voluptate exercitationem ut minima itaque iusto ipsum corrupti!</p>
+        </div>
+        <div class="box">
+            <i class="fas fa-globe"></i>
+            <h3>around the world</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore commodi earum, quis voluptate exercitationem ut minima itaque iusto ipsum corrupti!</p>
+        </div>
+        <div class="box">
+            <i class="fas fa-plane"></i>
+            <h3>fastest travel</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore commodi earum, quis voluptate exercitationem ut minima itaque iusto ipsum corrupti!</p>
+        </div>
+        <div class="box">
+            <i class="fas fa-hiking"></i>
+            <h3>adventures</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore commodi earum, quis voluptate exercitationem ut minima itaque iusto ipsum corrupti!</p>
+        </div>
+    </div>
+</section>
+<!--services section ends-->
+<!--gallery section start-->
+    <section class="gallery" id="gallery">
+        <h1 class="heading">
+            <span>g</span>
+            <span>a</span>
+            <span>l</span>
+            <span>l</span>
+            <span>e</span>
+            <span>r</span>
+            <span>y</span>
+        </h1>
+        <div class="box-container">
+            <div class="box">
+                <img src="g1.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore commodi earum, quis voluptate exercitationem ut minima itaque iusto ipsum corrupti!</p>
+                    <a href="gallery.html" class="btn">see more</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="g2.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore commodi earum, quis voluptate exercitationem ut minima itaque iusto ipsum corrupti!</p>
+                    <a href="#" class="btn">see more</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="g3.avif" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore commodi earum, quis voluptate exercitationem ut minima itaque iusto ipsum corrupti!</p>
+                    <a href="#" class="btn">see more</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="g4.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore commodi earum, quis voluptate exercitationem ut minima itaque iusto ipsum corrupti!</p>
+                    <a href="#" class="btn">see more</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="g5.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore commodi earum, quis voluptate exercitationem ut minima itaque iusto ipsum corrupti!</p>
+                    <a href="#" class="btn">see more</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="g6.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore commodi earum, quis voluptate exercitationem ut minima itaque iusto ipsum corrupti!</p>
+                    <a href="#" class="btn">see more</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="g7.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore commodi earum, quis voluptate exercitationem ut minima itaque iusto ipsum corrupti!</p>
+                    <a href="#" class="btn">see more</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="g8.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore commodi earum, quis voluptate exercitationem ut minima itaque iusto ipsum corrupti!</p>
+                    <a href="#" class="btn">see more</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="g9.avif" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore commodi earum, quis voluptate exercitationem ut minima itaque iusto ipsum corrupti!</p>
+                    <a href="#" class="btn">see more</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="g10.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore commodi earum, quis voluptate exercitationem ut minima itaque iusto ipsum corrupti!</p>
+                    <a href="#" class="btn">see more</a>
+                </div>
+            </div>
+        </div>
+    </section>
+<!--gallery section ends-->
+<!--review section start-->
+<section class="review" id="review">
+    <h1 class="heading">
+        <span>r</span>
+        <span>e</span>
+        <span>v</span>
+        <span>i</span>
+        <span>e</span>
+        <span>w</span>
+    </h1>
+    <div class="swiper-container review-slider">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <div class="box">
+                    <img src="akash.jpeg" alt="">
+                    <h3>akash</h3>
+                    <p>This travel planner website was straightforward to use and helped me efficiently organize my trip hassle-free</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="box">
+                    <img src="emily.avif" alt="">
+                    <h3>emily</h3>
+                    <p>This travel planner website was straightforward to use and helped me efficiently organize my trip hassle-free</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="box">
+                    <img src="john.avif" alt="">
+                    <h3>john</h3>
+                    <p>This travel planner website was straightforward to use and helped me efficiently organize my trip hassle-free</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="box">
+                    <img src="priya.jpeg" alt="">
+                    <h3>Priya</h3>
+                    <p>This travel planner website was straightforward to use and helped me efficiently organize my trip hassle-free</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+</section>
+<!--review section ends-->
+<!--contact section start-->
+<section class="contact" id="contact">
+    <h1 class="heading">
+        <span>c</span>
+        <span>o</span>
+        <span>n</span>
+        <span>t</span>
+        <span>a</span>
+        <span>c</span>
+        <span>t</span>
+    </h1>
+    <div class="row">
+        <div class="ima">
+            <img src="contact.png" alt="">
+        </div>
+        <form action="">
+            <div class="inputBox">
+                <input type="text" placeholder="Name">         
+                <input type="email" placeholder="Email">              
+                </div>              
+                <div class="inputBox">               
+                <input type="number" placeholder="Number">               
+                <input type="text" placeholder="subject">               
+                </div>               
+                <textarea placeholder="Message" name="" id="" cols="30" rows="10"></textarea>                                   
+                <a href="contact1.html">Submit</a>
+        </form>
+    </div>
+
+<!--contact section ends-->
+<!--footer section start-->
+    <section class="footer" id="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>about us</h3>
+                <p>Welcome to Travelize! We're your go-to source for personalized travel experiences.
+                    With a passion for exploration and a commitment to exceptional service, our team of experts
+                    is dedicated to crafting unforgettable adventures tailored to your preferences. From solo expeditions to group tours,
+                    we're here to turn your travel dreams into reality.</p>
+            </div>
+            <div class="box">
+                <h3>Branch locations</h3>
+                <a href="#">Hyderabad</a>
+                <a href="#">Mumbai</a>
+                <a href="#">Bangalore</a>
+                <a href="#">Delhi</a>
+                <a href="#">Kolkata</a>
+            </div>
+            <div class="box">
+                <h3>quick  links</h3>
+                <a href="#">home</a>
+                <a href="#">book</a>
+                <a href="#">packages</a>
+                <a href="#">services</a>
+                <a href="#">gallery</a>
+                <a href="#">review</a>
+                <a href="#">contact</a>
+            </div>
+            <div class="box">
+                <h3>follow us</h3>
+                <a href="#">facebook</a>
+                <a href="#">instagram</a>
+                <a href="#">twitter</a>
+                <a href="#">linkedin</a>
+            </div>
+        </div>
+        <h1 class="credit">created by  <span>    Shivani k  </span>|all rights reserved!</h1>
+<!--footer section ends-->
+
+
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+
+
+<!--JS file link-->
+<script>
+    let searchBtn = document.querySelector('#search-btn');
+    let searchBar = document.querySelector('.search-bar-container');
+    let formBtn = document.querySelector('#login-btn');
+    let loginForm = document.querySelector('.login-form-container');
+    let formClose = document.querySelector('#form-close');
+    let menu= document.querySelector('#menu-bar');
+    let navbar= document.querySelector('.navbar');
+    let imgBtn= document.querySelectorAll('.image');
+
+    window.onscroll = () =>{
+        searchBtn.classList.remove('fa-times');
+        searchBar.classList.remove('active');
+        menu.classList.toggle('fa-times');
+        navbar.classList.toggle('active');
+        loginForm.classList.remove('active');
+    }
+
+    searchBtn.addEventListener('click', () =>{
+        searchBtn.classList.toggle('fa-times');
+        searchBar.classList.toggle('active');
+    });
+
+    formBtn.addEventListener('click', () =>{
+        
+        loginForm.classList.add('active');
+    });
+    formClose.addEventListener('click', () =>{
+        
+        loginForm.classList.remove('active');
+    });
+    imgBtn.forEach(btn =>{
+        btn.addEventListener('click',()=>{
+            document.querySelector('.controls .active').classList.remove('active');
+            btn.classList.add('active');
+            let src= btn.getAttribute('data-src');
+            document.querySelector('#photo').src = src;
+        });
+    });
+
+    var swiper = new Swiper(".review-slider", {
+        spaceBetween: 20,
+        loop:true,
+        autoplay:
+        {
+            delay: 2500,
+            disableOnInteraction: false,
+        },
+        breakpoints:{
+            640:{
+                slidesPerview: 1,
+            },
+            768:{
+                slidesPerview: 2,
+            },
+            1024:{
+                slidesPerview: 3,
+            },
+        },
+    });
+    menu.addEventListener('click', () =>{
+    menu.classList.toggle('fa-times');
+    navbar.classList.toggle('active');
+    });
+    formBtn.addEventListener('click', () =>{ loginForm.classList.add('active'); });
+    formClose.addEventListener('click', () =>{ loginForm.classList.remove('active'); });
+</script>
+</body>
+</html>

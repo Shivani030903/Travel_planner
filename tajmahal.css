@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+img
+{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    height:100%;
+    width: 80%;
+}
+
+body {
+    font-family:'Nunito',sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #a0ac8c;
+}
+
+header {
+    background-color: #386676;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+h1, h2 {
+    margin: 0;
+    
+    font-family: 'Nunito', sans-serif;
+}
+
+main {
+    max-width: 1000px;
+    margin: 100px;
+    padding: 0 20px;
+}
+
+section {
+    background-color: #3b6166;
+    margin-bottom: 20px;
+    margin-left: 0px;
+    text-align: left;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(152, 146, 146, 0.1);
+    width: 130%;
+    align-content: flex-start;
+    background-color: rgba(58, 127, 132, 0.877);
+    box-shadow: inset -5px -5px rgba(38, 93, 97, 0.5);
+}
+
+ul {
+    padding: 0;
+    list-style-type: none;
+}
+p
+{
+    color: #fff;
+    font-size: 100%;
+}
+pre
+{
+    color: #fff;
+    font-size: 100%;
+    font-family:'Nunito', sans-serif ;
+}
+ul{
+    color: #fff;
+    font-size: 100%;
+    font-family:'Nunito', sans-serif ;
+}
+.button-container {
+    display: flex;
+    color: #25585a;
+    justify-content: center;
+    align-items: center;
+    height: 1px;
+    width: fit-content; 
+}
+
+.button {
+    padding: 10px 20px;
+    background-color: #467078; 
+    color: #25585a;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
